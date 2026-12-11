@@ -3,7 +3,17 @@
   <title>Paper Tracker — All papers</title>
   <id>https://mjucom.github.io/mjupapertraking/feeds/all.xml</id>
   <link href="https://mjucom.github.io/mjupapertraking/"/>
-  <updated>2026-12-10T18:05:29Z</updated>
+  <updated>2026-12-11T18:05:30Z</updated>
+  <entry>
+    <title>HedraRAG: Co-Optimizing Generation and Retrieval for Heterogeneous RAG Workflows</title>
+    <link href="https://doi.org/10.1145/3731569.3764806"/>
+    <id>https://doi.org/10.1145/3731569.3764806</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="SOSP 2025"/>
+    <summary>SOSP 2025 — Zhengyong Hu, Vibha Murthy, Zaifeng Pan, Wanlu Li, Xiaoyi Fang, Yufei Ding, Yuke Wang
+
+In this paper, we identify and tackle emerging system-level challenges in serving heterogeneous RAG workflows, characterized by complex stages and diverse request patterns. We present HedraRAG, a new system built on RAGraph, a graph-based abstraction that exposes optimization opportunities across stage-level parallelism, intra-request similarity, and inter-request skewness. These opportunities are expressed through graph transformations, including node splitting, reordering, edge addition and rewiring. Transformations are dynamically applied to wavefronts of subgraphs across concurrent requests and scheduled onto the CPU-GPU pipeline. Experiments across a wide range of workflows demonstrate that HedraRAG achieves more that 1.5× and up to 5× speedup over existing frameworks, offering a comprehensive solution for heterogeneous RAG workload serving.</summary>
+  </entry>
   <entry>
     <title>SAILS: Secure Activation-Based Inference-Time Latent Steering for Code Language Models (NDSS 2027) - routing artifacts and CWE-Pairs corpus</title>
     <link href="https://doi.org/10.14722/ndss.2027.231876"/>
@@ -993,15 +1003,5 @@ In a widely publicized recent announcement, Google established a formal 2029 dea
     <summary>CCS 2026 — Amit Agarwal, Sourav Das, Babak Poorebrahim Gilkalaye, Guru-Vamsi Policharla, Peter Rindal, Victor Shoup
 
 Batched threshold encryption (BTE) enables a committee of servers to jointly decrypt any chosen subset of ciphertexts from a large pool, while keeping all remaining ciphertexts private. BTE is a key building block for encrypted mempools, where transactions remain encrypted until block inclusion to mitigate maximal extractable value (MEV). Existing BTE schemes either require each ciphertext to be bound at the encryption time to a batch label or a slot index within a batch - introducing coordination and censorship concerns - or incur substantial computational overhead during batch decryption. In this paper, we present a simple and concretely efficient BTE construction based on pairing-based cryptography that eliminates the need to bind ciphertexts to batch-specific information during encryption. Our scheme achieves the shortest ciphertext size among all known BTE constructions, matching the size of a standard ElGamal ciphertext. By designing the scheme to be FFT-compatible, we obtain batch decryption complexity of O(B log B) group exponentiations and O(B) pairings, where B denotes the size of the dynamically selected batch. We implement our scheme alongside three baseline schemes in an optimized C++ codebase over BLS12-381, using AVX-512 vectorization, FFT-based backends where applicable, and additional low-level optimizations. At batch size B = 512, on a single core, our scheme requires approximately 767 ms total for decryption, compared with 1325 ms for an FFT optimized versi</summary>
-  </entry>
-  <entry>
-    <title>Bust a Shuffle! A Formal Privacy Analysis of Voting Protocols with Multi-Server Mix Nets</title>
-    <link href="https://doi.org/10.1145/3830454.3846583"/>
-    <id>https://doi.org/10.1145/3830454.3846583</id>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <category term="CCS 2026"/>
-    <summary>CCS 2026 — Alexandre Debant, Robert Künnemann, Johannes Müller
-
-Vote privacy is a fundamental property of secure e-voting protocols. This is usually accomplished using mix nets, which shuffle and thus anonymize the votes cast. To distribute trust regarding vote privacy, mix nets with multiple servers are often required, especially in high-stakes elections. Formal, computer-aided verification has become a well-established method for verifying whether e-voting protocols ensure vote privacy. Numerous studies in this field have significantly advanced our understanding of vote privacy. However, existing studies of e-voting protocols based on verifiable mix nets have a significant limitation: they idealize the mix net's functionality or consider only a single mix server that is fully trusted regarding vote privacy. While this is understandable given the limitations of existing verification tools, it restricts the class of protocols that can be accurately analyzed. Previous research shows that this abstraction can result in overlooked vote privacy attacks. To address this open research problem, we present the first formal fine-grained model of a mix net which allows us to consider an arbitrary number of mixers. Using the ProVerif tool, we applied this model to verify that the Helios protocol, its variants Belenios and BeleniosRF, and the Perfectly Private Audit Trail (PPAT) protocol all provide vote privacy when considering this more accurate modeling of multi-server mix nets.</summary>
   </entry>
 </feed>
