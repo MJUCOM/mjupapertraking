@@ -3,7 +3,7 @@
   <title>Paper Tracker — Memory Safety</title>
   <id>https://mjucom.github.io/mjupapertraking/feeds/memory-safety.xml</id>
   <link href="https://mjucom.github.io/mjupapertraking/"/>
-  <updated>2026-12-11T18:05:30Z</updated>
+  <updated>2026-12-12T18:05:26Z</updated>
   <entry>
     <title>AutoSOUP: Safety-Oriented Unit Proof Generation for Memory-Safety Verification</title>
     <link href="https://doi.org/10.1145/3830454.3846765"/>
@@ -142,7 +142,7 @@ Memory safety vulnerabilities account for approximately 70% of reported security
     <category term="ICSE 2026"/>
     <summary>ICSE 2026 — Zhang Wen, Botang Xiao, Qingchen Kong, Boyang Yi, Suxin Ji, Yage Hu, Songlan Wang, Wenwen Wang
 
-This is the artifact for BFix. For docker image, please check V2 edition: https://zenodo.org/records/18264808</summary>
+Fixing memory leaks in software is crucial to improving system efficiency, reliability, and stability. Nevertheless, manually fixing memory leaks is not only time-consuming but also prone to errors. Recent research has proposed program repair techniques to fix memory leaks automatically. However, a common limitation of prior techniques is that they cannot tackle memory leaks in binary code. Given the huge popularity of binary code, it is highly necessary to fix its hidden memory leaks. To this end, this paper presents BFix, the first-ever binary-level memory-leak fixing tool. BFix creates effective binary analysis techniques to overcome the unique technical challenges of automatically and safely fixing memory leaks in binaries. Our experimental results show that BFix can achieve promising fixing effectiveness and efficiency, comparable to state-of-the-art source-level fixing tools. Meanwhile, it has a negligible impact on binary code size and performance. CCS Concepts • Software and its</summary>
   </entry>
   <entry>
     <title>HarnessLLM: Rust Verification Harness Generation with Large Language Models</title>
