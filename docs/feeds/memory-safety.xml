@@ -3,7 +3,7 @@
   <title>Paper Tracker — Memory Safety</title>
   <id>https://mjucom.github.io/mjupapertraking/feeds/memory-safety.xml</id>
   <link href="https://mjucom.github.io/mjupapertraking/"/>
-  <updated>2026-12-12T18:05:26Z</updated>
+  <updated>2026-12-13T18:05:25Z</updated>
   <entry>
     <title>AutoSOUP: Safety-Oriented Unit Proof Generation for Memory-Safety Verification</title>
     <link href="https://doi.org/10.1145/3830454.3846765"/>
@@ -133,16 +133,6 @@ The V8 JavaScript (JS) and WebAssembly (Wasm) engine powers Google Chrome and ot
     <summary>CCS 2026 — Xiang Cheng, Fan Sang, Yibin Yang, Hang Zhang, Sangdon Park, Xiaokuan Zhang, Taesoo Kim
 
 Memory safety vulnerabilities account for approximately 70% of reported security bugs, prompting the adoption of Rust, a systems programming language designed to prevent such issues through compile-time checks. While Rust categorizes code into safe and unsafe regions, we identify a previously understudied class of vulnerabilities: modular unsafe functions (MUF) in Rust code. These functions appear safe to the compiler but are, in fact, unsafe within the whole module's APIs and can cause undefined behavior without using the unsafe keyword, leading to a misleading sense of safety and unsound issues in Rust. We present the first systematic study of mufs, defining five root cause categories from empirical analysis. We develop Coin, a detection system using fine-tuned large language models for vulnerability identification and proof-of-concept generation. Coin achieves 63.7% precision and 80.4% recall on labeled evaluation set, outperforming existing tools. On evaluation of 10,000 randomly sampled Rust crates, Coin identified 26 unknown mufs with 14 developer confirmations and 10 CVE assignments.</summary>
-  </entry>
-  <entry>
-    <title>BFix: Automated Safe Memory-Leak Fixing for Binary Code</title>
-    <link href="https://doi.org/10.1145/3744916.3773234"/>
-    <id>https://doi.org/10.1145/3744916.3773234</id>
-    <updated>2026-10-16T00:00:00Z</updated>
-    <category term="ICSE 2026"/>
-    <summary>ICSE 2026 — Zhang Wen, Botang Xiao, Qingchen Kong, Boyang Yi, Suxin Ji, Yage Hu, Songlan Wang, Wenwen Wang
-
-Fixing memory leaks in software is crucial to improving system efficiency, reliability, and stability. Nevertheless, manually fixing memory leaks is not only time-consuming but also prone to errors. Recent research has proposed program repair techniques to fix memory leaks automatically. However, a common limitation of prior techniques is that they cannot tackle memory leaks in binary code. Given the huge popularity of binary code, it is highly necessary to fix its hidden memory leaks. To this end, this paper presents BFix, the first-ever binary-level memory-leak fixing tool. BFix creates effective binary analysis techniques to overcome the unique technical challenges of automatically and safely fixing memory leaks in binaries. Our experimental results show that BFix can achieve promising fixing effectiveness and efficiency, comparable to state-of-the-art source-level fixing tools. Meanwhile, it has a negligible impact on binary code size and performance. CCS Concepts • Software and its</summary>
   </entry>
   <entry>
     <title>HarnessLLM: Rust Verification Harness Generation with Large Language Models</title>
@@ -1003,5 +993,15 @@ Rust is gaining traction as a safe systems programming language with its strong 
     <summary>USENIX Sec 2024 — Zheng Yu, Ganxiang Yang, Xinyu Xing
 
 In software development, the prevalence of unsafe languages such as C and C++ introduces potential vulnerabilities, especially within the heap, a pivotal component for dynamic memory allocation. Despite its significance, heap management complexities have made heap corruption pervasive, posing severe threats to system security. While prior solutions aiming for temporal and spatial memory safety exhibit overheads deemed impractical, we present ShadowBound, a unique heap memory protection design. At its core, ShadowBound is an efficient out-of-bounds defense that can work with various use-after-free defenses (e.g. MarkUS, FFMalloc, PUMM) without compatibility constraints. We harness a shadow memory-based metadata management mechanism to store heap chunk boundaries and apply customized compiler optimizations tailored for boundary checking. We implemented ShadowBound atop the LLVM framework and integrated three state-of-the-art use-after-free defenses. Our evaluations show that ShadowBound provides robust heap protection with minimal time and memory overhead, suggesting its effectiveness and efficiency in safeguarding real-world programs against prevalent heap vulnerabilities.</summary>
+  </entry>
+  <entry>
+    <title>Voodoo: Memory Tagging, Authenticated Encryption, and Error Correction through MAGIC</title>
+    <link href="https://www.usenix.org/conference/usenixsecurity24/presentation/lamster"/>
+    <id>https://www.usenix.org/conference/usenixsecurity24/presentation/lamster</id>
+    <updated>2026-10-16T00:00:00Z</updated>
+    <category term="USENIX Sec 2024"/>
+    <summary>USENIX Sec 2024 — Lukas Lamster, Martin Unterguggenberger, David Schrammel, Stefan Mangard
+
+Confidentiality, authenticity, integrity of data, and runtime security are ubiquitous concerns in modern computer systems. However, these security concerns have traditionally been addressed by separate mechanisms. Error-correcting codes (ECC) detect and correct DRAM errors, ensuring the integrity of stored data. Authenticated memory encryption provides data confidentiality and authenticity. Memory tagging enforces memory safety, thereby improving runtime security. The lack of a combined primitive increases system complexity, memory overheads, and the overall performance impact. In this work, we present Voodoo, the first combined scheme for authenticated encryption, DRAM error correction, and memory tagging. Our design extends the MAGIC mode for authenticated encryption and error correction proposed by Kounavis et al. With Voodoo, DRAM data is encrypted, and a tag-dependent message authentication code protects the integrity of the stored data while simultaneously allowing for the correction of DRAM faults. Thus, we can implement a wide range of tagged memory architectures without introducing additional memory requests or storage overheads. We present three tag encoding schemes providing up to 36 tag bits per cache line. Using the gem5 simulator, we implement and benchmark our design. Our evaluation shows a low runtime overhead of 1.4% on average compared to a system without any of the provided security features. We use a Monte-Carlo simulation of a DRAM fault model based on re</summary>
   </entry>
 </feed>
