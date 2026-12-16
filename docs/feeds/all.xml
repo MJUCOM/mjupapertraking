@@ -3,7 +3,17 @@
   <title>Paper Tracker — All papers</title>
   <id>https://mjucom.github.io/mjupapertraking/feeds/all.xml</id>
   <link href="https://mjucom.github.io/mjupapertraking/"/>
-  <updated>2026-12-15T18:05:32Z</updated>
+  <updated>2026-12-16T18:05:36Z</updated>
+  <entry>
+    <title>GeoDPZO: Symmetry-Aware Differentially Private Zeroth-Order Optimization for Efficient LLM Fine-Tuning</title>
+    <link href="https://doi.org/10.14722/ndss.2027.230175"/>
+    <id>https://doi.org/10.14722/ndss.2027.230175</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <category term="NDSS 2027"/>
+    <summary>NDSS 2027 — Haichao Sha, Zihao Wang, Yuncheng Wu, Ergute Bao, Cuiping Li, Hong Chen
+
+Differential privacy (DP) is a principled approach for protecting sensitive data in large language model (LLM) fine-tuning, but standard DP-SGD is often impractical due to the huge memory overhead of per-record gradient computation. Differentially private zeroth-order optimization (DPZO) addresses this issue by replacing the first-order gradients with loss-query-based zeroth-order estimates. However, existing DPZO methods face a fundamental trade-off: using a single random direction leads to inaccurate and unstable estimates, while sampling multiple directions improves stability at the cost of substantial forward-evaluation overhead and higher-dimensional DP perturbation. In this paper, we revisit DPZO from a geometric perspective and identify an implicit symmetry structure in multi-direction zeroth-order estimates. We show that this symmetry helps explain why multi-direction aggregation stabilizes DPZO: under symmetric ZO estimation, clipping may shrink the update magnitude but preserves positive alignment with the expected ZO gradient. This insight suggests a new design principle: instead of simply increasing the number of sampled directions, we can enhance the symmetry of per-record ZO estimators before clipping. Motivated by this principle, we propose GeoDPZO, a geometry-augmented DPZO framework with two symmetry-aware clipping mechanisms, GeoDPZO-SC and GeoDPZO-LC, for different symmetry regimes. Extensive experiments on representative tasks and model families demonstrat</summary>
+  </entry>
   <entry>
     <title>HedraRAG: Co-Optimizing Generation and Retrieval for Heterogeneous RAG Workflows</title>
     <link href="https://doi.org/10.1145/3731569.3764806"/>
@@ -993,15 +1003,5 @@ Flow correlation attacks threaten Tor's anonymity by linking both ends of a comm
     <summary>CCS 2026 — Benjamin Dowling, Bhagya Wimalasiri
 
 In a widely publicized recent announcement, Google established a formal 2029 deadline for completing its post-quantum cryptography (PQC) migration---one that deliberately preempts the 2035 deadline set by NIST and the US federal government to complete the deprecation of classical public-key algorithms. Google cited faster-than-expected progress across three fronts: quantum computing hardware development; quantum error correction; and revised estimates of the resources required for quantum computers to break current cryptographic schemes; as motivation for setting an ambitious internal target ahead of the regulatory horizon. This tightened deadline places particular pressure on existing cryptographic protocols that rely on classical key exchange primitives for secure communication. Our work aims to ease this transition by constructing a unified, formally analyzed security framework for migrating classical key exchange constructions to their post-quantum counterparts.</summary>
-  </entry>
-  <entry>
-    <title>BTX and SimpleBTE: Efficient Batched Threshold Encryption</title>
-    <link href="https://doi.org/10.1145/3830454.3846659"/>
-    <id>https://doi.org/10.1145/3830454.3846659</id>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <category term="CCS 2026"/>
-    <summary>CCS 2026 — Amit Agarwal, Sourav Das, Babak Poorebrahim Gilkalaye, Guru-Vamsi Policharla, Peter Rindal, Victor Shoup
-
-Batched threshold encryption (BTE) enables a committee of servers to jointly decrypt any chosen subset of ciphertexts from a large pool, while keeping all remaining ciphertexts private. BTE is a key building block for encrypted mempools, where transactions remain encrypted until block inclusion to mitigate maximal extractable value (MEV). Existing BTE schemes either require each ciphertext to be bound at the encryption time to a batch label or a slot index within a batch - introducing coordination and censorship concerns - or incur substantial computational overhead during batch decryption. In this paper, we present a simple and concretely efficient BTE construction based on pairing-based cryptography that eliminates the need to bind ciphertexts to batch-specific information during encryption. Our scheme achieves the shortest ciphertext size among all known BTE constructions, matching the size of a standard ElGamal ciphertext. By designing the scheme to be FFT-compatible, we obtain batch decryption complexity of O(B log B) group exponentiations and O(B) pairings, where B denotes the size of the dynamically selected batch. We implement our scheme alongside three baseline schemes in an optimized C++ codebase over BLS12-381, using AVX-512 vectorization, FFT-based backends where applicable, and additional low-level optimizations. At batch size B = 512, on a single core, our scheme requires approximately 767 ms total for decryption, compared with 1325 ms for an FFT optimized versi</summary>
   </entry>
 </feed>
