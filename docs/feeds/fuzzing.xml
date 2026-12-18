@@ -3,7 +3,7 @@
   <title>Paper Tracker — Fuzzing</title>
   <id>https://mjucom.github.io/mjupapertraking/feeds/fuzzing.xml</id>
   <link href="https://mjucom.github.io/mjupapertraking/"/>
-  <updated>2026-12-17T18:05:43Z</updated>
+  <updated>2026-12-18T18:05:42Z</updated>
   <entry>
     <title>A Unified Approach to Bridge Snapshot Fuzzing from Low-Level Browser Vulnerabilities to Web Applications</title>
     <link href="https://doi.org/10.1145/3830454.3846926"/>
@@ -60,7 +60,7 @@ Analyzing embedded systems firmware for security vulnerabilities is challenging 
     <id>https://doi.org/10.1145/3830454.3846768</id>
     <updated>2026-11-14T00:00:00Z</updated>
     <category term="CCS 2026"/>
-    <summary>CCS 2026 — Shibo Ai, Shao Chen Zhang, Hugo Lefeuvre, Margo Seltzer
+    <summary>CCS 2026 — Shibo Ai, Shao Chen Zhang, Hugo Lefeuvre, Margo I. Seltzer
 
 Compartmentalization is an approach that limits the amount of damage a bug or security breach can wreak by decomposing a program into isolated compartments that each run with the least degree of privilege necessary. When compartmentalizing a program, developers must carefully harden the communications between compartments (i.e., compartment interfaces) to prevent attacks from spreading across boundaries. Unfortunately, this hardening is error-prone and often ad-hoc, leading to Compartment Interface Vulnerabilities (CIVs), a class of bugs that can render compartmentalized programs no more secure than their monolithic counterparts. Despite the potential impact of these bugs, the community has little understanding of how effective today's interface defenses are. This work systematically evaluates the strengths and limitations of CIV defenses deployed in production-grade compartmentalized programs. We audit a representative corpus of 25 popular compartmentalized programs in OpenBSD using a combination of manual analysis, fuzzing, and LLM agents. Our study identifies 81 CIVs, some over a decade old, with impacts as varied as memory corruption, information leakage, and logic bugs, and as severe as arbitrary code execution. We systematize our findings to extract high-level patterns that characterize these issues and derive more effective approaches to address them. Our results expose the strengths of OpenBSD's approach, such as how its avoidance of shared memory eliminates entire cl</summary>
   </entry>

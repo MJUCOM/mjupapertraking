@@ -3,7 +3,7 @@
   <title>Paper Tracker — Rust</title>
   <id>https://mjucom.github.io/mjupapertraking/feeds/rust.xml</id>
   <link href="https://mjucom.github.io/mjupapertraking/"/>
-  <updated>2026-12-17T18:05:43Z</updated>
+  <updated>2026-12-18T18:05:42Z</updated>
   <entry>
     <title>Lemur: Scalable Post-Quantum Synchronized Multi-Signatures</title>
     <link href="https://doi.org/10.1145/3830454.3846676"/>
@@ -150,7 +150,7 @@ Memory safety vulnerabilities remain prevalent in today's software systems and o
     <id>https://doi.org/10.1145/3744916.3773227</id>
     <updated>2026-10-16T00:00:00Z</updated>
     <category term="ICSE 2026"/>
-    <summary>ICSE 2026 — Wenqiang Luo, Jacky Keung, Boyang Yang, Jacques Klein, Tegawendé François Bissyandé, Haoye Tian, Bach Le
+    <summary>ICSE 2026 — Wenqiang Luo, Jacky Wai Keung, Boyang Yang, Jacques Klein, Tegawendé François Bissyandé, Haoye Tian, Bach Le
 
 Recent advances in leveraging LLMs for APR have demonstrated impressive capabilities in fixing software defects. However, current LLM-based approaches predominantly focus on mainstream programming languages like Java and Python, neglecting less prevalent but emerging languages such as Rust due to expensive training resources, limited datasets, and insufficient community support. This narrow focus creates a significant gap in repair capabilities across the programming language spectrum, where the full potential of LLMs for comprehensive multilingual program repair remains largely unexplored. To address this limitation, we introduce a novel cross-language program repair approach LANTERN that leverages LLMs’ differential proficiency across languages through a multi-agent iterative repair paradigm. Our technique strategically translates defective code from languages where LLMs exhibit weaker repair capabilities to languages where they demonstrate stronger performance, without requiring additional training. A key innovation of our approach is an LLM-based decision-making system that dynamically selects optimal target languages based on bug characteristics and continuously incorporates feedback from previous repair attempts. We evaluate our method on xCodeEval, a comprehensive multilingual benchmark comprising 5,068 bugs across 11 programming languages. Results demonstrate significant enhancement in repair effectiveness, particularly for underrepresented languages, with Rust showin</summary>
   </entry>
