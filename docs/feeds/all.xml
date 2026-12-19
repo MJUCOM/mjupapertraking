@@ -3,7 +3,7 @@
   <title>Paper Tracker — All papers</title>
   <id>https://mjucom.github.io/mjupapertraking/feeds/all.xml</id>
   <link href="https://mjucom.github.io/mjupapertraking/"/>
-  <updated>2026-12-18T18:05:42Z</updated>
+  <updated>2026-12-19T18:05:49Z</updated>
   <entry>
     <title>GeoDPZO: Symmetry-Aware Differentially Private Zeroth-Order Optimization for Efficient LLM Fine-Tuning</title>
     <link href="https://doi.org/10.14722/ndss.2027.230175"/>
@@ -20,7 +20,7 @@ Differential privacy (DP) is a principled approach for protecting sensitive data
     <id>https://doi.org/10.1145/3731569.3764806</id>
     <updated>2026-12-12T00:00:00Z</updated>
     <category term="SOSP 2025"/>
-    <summary>SOSP 2025 — Zhengyong Hu, Vibha Murthy, Zaifeng Pan, Wanlu Li, Xiaoyi Fang, Yufei Ding, Yuke Wang
+    <summary>SOSP 2025 — Zhengding Hu, Vibha Murthy, Zaifeng Pan, Wanlu Li, Xiaoyi Fang, Yufei Ding, Yuke Wang
 
 In this paper, we identify and tackle emerging system-level challenges in serving heterogeneous RAG workflows, characterized by complex stages and diverse request patterns. We present HedraRAG, a new system built on RAGraph, a graph-based abstraction that exposes optimization opportunities across stage-level parallelism, intra-request similarity, and inter-request skewness. These opportunities are expressed through graph transformations, including node splitting, reordering, edge addition and rewiring. Transformations are dynamically applied to wavefronts of subgraphs across concurrent requests and scheduled onto the CPU-GPU pipeline. Experiments across a wide range of workflows demonstrate that HedraRAG achieves more that 1.5× and up to 5× speedup over existing frameworks, offering a comprehensive solution for heterogeneous RAG workload serving.</summary>
   </entry>
