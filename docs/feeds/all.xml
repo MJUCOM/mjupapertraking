@@ -3,7 +3,17 @@
   <title>Paper Tracker — All papers</title>
   <id>https://mjucom.github.io/mjupapertraking/feeds/all.xml</id>
   <link href="https://mjucom.github.io/mjupapertraking/"/>
-  <updated>2026-12-22T18:05:33Z</updated>
+  <updated>2026-12-23T18:05:53Z</updated>
+  <entry>
+    <title>Unbalanced Fuzzy Private Set Intersection for L∞ Distance: Achieving Sublinear Communication with Large Set Size</title>
+    <link href="https://www.usenix.org/conference/usenixsecurity26/presentation/meng"/>
+    <id>https://www.usenix.org/conference/usenixsecurity26/presentation/meng</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="USENIX Sec 2026"/>
+    <summary>USENIX Sec 2026 — Shengzhe Meng, Xiaodong Wang, Xv Zhou, Bei Liang
+
+Fuzzy private set intersection (PSI) is a cryptographic protocol that enables two parties to compute the intersection of their sets under approximate matching, with variants including standard fuzzy PSI and fuzzy PSI with sender privacy (PSI-SP). Although recent advances have led to efficient fuzzy PSI protocols, most are designed for the balanced case where both sets are of similar size. In practice, however, many applications involve highly unbalanced sets (e.g., where the receiver's set is much larger than the sender's, or vice versa). This work focuses on unbalanced fuzzy PSI for the l ∞ metric. We observe that communication in existing protocols is dominated by the transmission of oblivious key-value stores (OKVS), especially when set sizes are imbalanced. This overhead can be reduced using batch private information retrieval (BatchPIR) if the OKVS is sparse. However, such optimization requires spatial hashing with specific properties, and few existing spatial hashing schemes satisfy these requirements. In this work, we reformulate spatial hashing and propose two new schemes: one non-interactive and one interactive, each suited to different input set conditions. Based on these, we design two unbalanced fuzzy PSI protocols that combine sparse OKVS with BatchPIR to achieve sublinear communication in the size of the larger set. The first protocol is suitable for scenarios where the receiver holds a larger set, while the second is designed for cases where the sender possesse</summary>
+  </entry>
   <entry>
     <title>GeoDPZO: Symmetry-Aware Differentially Private Zeroth-Order Optimization for Efficient LLM Fine-Tuning</title>
     <link href="https://doi.org/10.14722/ndss.2027.230175"/>
@@ -100,7 +110,7 @@ Young adults increasingly seek intimacy and express their sexuality online. At t
     <id>https://doi.org/10.1145/3830454.3846792</id>
     <updated>2026-11-14T00:00:00Z</updated>
     <category term="CCS 2026"/>
-    <summary>CCS 2026 — Annika Wilde, Marco Gutfleisch, Felix Reichmann, Anirban Chakraborty, Yuval Yarom, M. Angela Sasse, Ghassan O. Karame
+    <summary>CCS 2026 — Annika Wilde, Marco Gutfleisch, Felix Reichmann, Anirban Chakraborty, Yuval Yarom, Martina Angela Sasse, Ghassan O. Karame
 
 Trusted Execution Environments (TEEs) have become a cornerstone of modern cloud computing, providing strong confidentiality and integrity guarantees for both code and data. A critical component of this trust model is remote attestation, which enables external entities to verify the authenticity and integrity of code executing within a TEE through cryptographic measurements. However, the effectiveness of remote attestation fundamentally depends on the verifier's ability to trace the reported measurement back to the original source code — a property that can only be guaranteed through reproducible builds. In this paper, we investigate the reproducibility of TEE builds through a technical analysis of 115 TEE deployments. Our analysis spans popular TEEs such as Intel SGX, Intel TDX, and AMD SEV, and reveals that a striking 91% of those deployments were not reproducible, with 80% failing to provide both source code and a reference build, the two essential prerequisites for reproducibility. To explore the root causes, we contacted the maintainers of 50 SGX projects and managed to recruit 12 developers from industry and academia for interviews. Only one of our participants reported that reproducibility is a priority during development, effectively confirming our technical findings. Beyond technical barriers (e.g., timestamps included in the binary) that can be readily addressed, we identify broader ecosystem-level challenges, such as the lack of control over the build environment in</summary>
   </entry>
@@ -230,7 +240,7 @@ Post-Compromise Security (PCS) expresses that even after a party has been compro
     <id>https://doi.org/10.1145/3830454.3847016</id>
     <updated>2026-11-14T00:00:00Z</updated>
     <category term="CCS 2026"/>
-    <summary>CCS 2026 — Diana Berbecaru, Deepika Saxena
+    <summary>CCS 2026 — Diana Gratiela Berbecaru, Deepika Saxena
 
 It is our great pleasure to welcome you to the 3rd Workshop on Trusted Computing and Artificial Intelligence applied to Cybersecurity 2026 (TrustAICyberSec'26), co-located with the 2026 ACM SIGSAC Conference on Computer and Communications Security in The Hague, Netherlands. The workshop is conceived as a forum that brings together research communities from diverse domains, primarily security and privacy, as well as artificial intelligence and related application areas. The workshop topics span advanced cyberattack techniques, trusted computing-based approaches for mitigating cyber threats, security issues and protection mechanisms for IoT and embedded systems, and the use of artificial intelligence algorithms for intrusion detection. This year's call for contributions invited both full research papers and Systematization-of-knowledge submissions, resulting in the acceptance of nine full research papers. The workshop program also features a keynote talk by Assoc. Prof. Nhien-An Le-Khac (University College Dublin, Ireland), entitled ''Robustness of Deep Learning-Based Autonomous Anomaly Detection Systems Deployed in SDN-IoT Networks''.</summary>
   </entry>
@@ -500,7 +510,7 @@ Applications of Artificial Intelligence (AI), Machine Learning (ML), and data mi
     <id>https://doi.org/10.1145/3830454.3846623</id>
     <updated>2026-11-14T00:00:00Z</updated>
     <category term="CCS 2026"/>
-    <summary>CCS 2026 — Zhuoran Tan, Wenbo Guo, Jiewen Luo, Taylor Brierley, Jeremy Singer, Christos Anagnostopoulos
+    <summary>CCS 2026 — Zhuoran Tan, Wenbo Guo, Jiewen Luo, Taylor Brierley, Jeremy Singer, Christos B. Anagnostopoulos
 
 Advanced software supply chain (SSC) attacks are increasingly runtime-only and leave fragmented evidence across hosts, services, and build/dependency layers, making any single telemetry stream insufficient for chain reconstruction. Despite this, no existing dataset provides multi-source runtime monitoring data with end-to-end chain-level ground truth for SSC attacks, leaving the observability limits of such attacks poorly understood. We present SynthChain, a multi-source runtime dataset with chain-level ground truth derived from real-world malicious packages and exploit campaigns, and use it to empirically study observability limits in SSC attacks. SynthChain covers seven representative SSC exploit scenarios across PyPI, npm, and C++ supply chains, spanning Windows, Linux, and containerized environments, with annotations for 14 MITRE ATT&amp;CK tactics, 161 techniques, and 2,919 manually verified Indicator of Compromise (IOC) annotations across 22 log files spanning 11 telemetry types. Our observability analysis shows that no single source is chain-complete: even the best single source recovers fewer than 40% of expected attack steps. Fusing just two complementary sources improves reconstruction by roughly 1.6×, but gains depend on which sources are combined rather than how many. We identify three systematic failure modes---missing-phase gaps, attribution breaks, and ambiguity---and derive telemetry planning guidelines that do not require prior knowledge of specific attacks. A pr</summary>
   </entry>
@@ -993,15 +1003,5 @@ Nginx serves as the authentication enforcement point for millions of web applica
     <summary>CCS 2026 — Haeseung Jeon, Yeonseo Cho, Nate Mathews, Rob Jansen, Marc Juarez, Se Eun Oh
 
 Flow correlation attacks threaten Tor's anonymity by linking both ends of a communication circuit. Yet, existing correlation models rely on artificial datasets, resulting in significant performance degradation when evaluated against the sparse and highly variable nature of live Tor traffic. In this paper, we challenge this unrealistic evaluation by introducing two new datasets: Correlated GTT23, constructed from genuine exit traces, and Correlated CellFlow, comprising ground-truth flow pairs that we directly collected from the live Tor network. To tackle the unique challenges of these datasets, we propose ESPRESSO, a robust flow correlation attack tailored for realistic Tor traffic. ESPRESSO utilizes a density-based window representation via Kernel Density Estimation (KDE) to dynamically adapt to differences in transmission volume across a trace. Our results show that ESPRESSO outperforms state-of-the-art Tor flow correlation attacks, significantly improving detection accuracy across various scenarios, including standard settings and traffic drifted by temporal and network environment shifts. Notably, ESPRESSO achieves an impressive 88% True Positive Rate (TPR) at a False Positive Rate (FPR) of 10-5, whereas DeepCoFFEA, the state-of-the-art attack, degrades to a near-zero TPR for the same FPR. This robustness holds even under adversarial constraints, including partial trace observations (as few as 500 cells) and limited visibility over the network under large numbers of concu</summary>
-  </entry>
-  <entry>
-    <title>Bridging the Cryptographic Transition: A Unified Framework for Post-Quantum Key Exchange</title>
-    <link href="https://doi.org/10.1145/3830454.3846635"/>
-    <id>https://doi.org/10.1145/3830454.3846635</id>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <category term="CCS 2026"/>
-    <summary>CCS 2026 — Benjamin Dowling, Bhagya Wimalasiri
-
-In a widely publicized recent announcement, Google established a formal 2029 deadline for completing its post-quantum cryptography (PQC) migration---one that deliberately preempts the 2035 deadline set by NIST and the US federal government to complete the deprecation of classical public-key algorithms. Google cited faster-than-expected progress across three fronts: quantum computing hardware development; quantum error correction; and revised estimates of the resources required for quantum computers to break current cryptographic schemes; as motivation for setting an ambitious internal target ahead of the regulatory horizon. This tightened deadline places particular pressure on existing cryptographic protocols that rely on classical key exchange primitives for secure communication. Our work aims to ease this transition by constructing a unified, formally analyzed security framework for migrating classical key exchange constructions to their post-quantum counterparts.</summary>
   </entry>
 </feed>

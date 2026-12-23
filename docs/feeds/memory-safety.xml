@@ -3,7 +3,7 @@
   <title>Paper Tracker — Memory Safety</title>
   <id>https://mjucom.github.io/mjupapertraking/feeds/memory-safety.xml</id>
   <link href="https://mjucom.github.io/mjupapertraking/"/>
-  <updated>2026-12-22T18:05:33Z</updated>
+  <updated>2026-12-23T18:05:53Z</updated>
   <entry>
     <title>AutoSOUP: Safety-Oriented Unit Proof Generation for Memory-Safety Verification</title>
     <link href="https://doi.org/10.1145/3830454.3846765"/>
@@ -590,7 +590,7 @@ Efficient cloud computing relies on in-process isolation to optimize performance
     <id>https://doi.org/10.14722/ndss.2025.230924</id>
     <updated>2026-10-16T00:00:00Z</updated>
     <category term="NDSS 2025"/>
-    <summary>NDSS 2025 — Hengkai Ye, Hu Hong
+    <summary>NDSS 2025 — Hengkai Ye, Hong Hu
 
 Code injection was a favored technique for attackers to exploit buffer overflow vulnerabilities decades ago. Subsequently, the widespread adoption of lightweight solutions like write-xor-execute (W⊕X) effectively mitigated most of these attacks by disallowing writable-and-executable memory. However, we observe multiple concerning cases where software developers accidentally disabled W⊕X and reintroduced executable stacks to popular applications. Although each violation has been properly fixed, a lingering question remains: what underlying factors contribute to these recurrent mistakes among developers, even in contemporary software development practices? In this paper, we conduct two investigations to gain a comprehensive understanding of the challenges associated with properly enforcing W⊕X in Linux systems. First, we delve into program-hardening tools to assess whether experienced security developers consistently catch the necessary steps to avoid executable stacks. Second, we analyze the enforcement of W⊕X on Linux by inspecting the source code of the compilation toolchain, the kernel, and the loader. Our investigation reveals that properly enforcing W⊕X on Linux requires close collaboration among multiple components. These tools form a complex chain of trust and dependency to safeguard the program stack. However, developers, including security researchers, may overlook the subtle yet essential .note.GNU-stack section when writing assembly code for various purposes, and in</summary>
   </entry>

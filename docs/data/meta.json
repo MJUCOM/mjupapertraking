@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:05:33+00:00",
+ "updated": "2026-12-23T18:05:53+00:00",
  "venues": [
   {
    "id": "ccs",
@@ -117,7 +117,7 @@
   "usenixsec:2023": 422,
   "usenixsec:2024": 417,
   "usenixsec:2025": 438,
-  "usenixsec:2026": 363
+  "usenixsec:2026": 364
  },
  "errors": []
 }
