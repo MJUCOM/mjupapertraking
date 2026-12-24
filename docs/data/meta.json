@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:05:53+00:00",
+ "updated": "2026-12-24T18:06:40+00:00",
  "venues": [
   {
    "id": "ccs",
@@ -119,5 +119,13 @@
   "usenixsec:2025": 438,
   "usenixsec:2026": 364
  },
- "errors": []
+ "errors": [
+  "ccs 2025: Unterminated string starting at: line 1 column 657442 (char 657441)",
+  "ccs 2026: Unterminated string starting at: line 1 column 862034 (char 862033)",
+  "ndss 2025: Unterminated string starting at: line 1 column 1422778 (char 1422777)",
+  "sp 2025: Unterminated string starting at: line 1 column 1182023 (char 1182022)",
+  "sp 2026: Unterminated string starting at: line 1 column 1730821 (char 1730820)",
+  "icse 2025: Expecting ',' delimiter or ']': line 1 column 1496970 (char 1496969)",
+  "icse 2026: Unterminated string starting at: line 1 column 1203768 (char 1203767)"
+ ]
 }
